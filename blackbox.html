@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!--
+    Anything you put in between the double-dash arrow symbols shown around
+    this block of text is designated a 'comment' intended for human coders
+    and ignored by the computer. The top "<!DOCTYPE html>" line of code 
+    declares that this text file is to be interpreted as HTML code.
+-->
+
+<html lang=en>
+<!--
+    This opening tag marks the start of the html code.  Everything below
+    until the </html> closing tag is part of this element. "lang" is an
+    attribute defining the language of the website. The value "en" 
+    indicates this site is written in English. We indent the content
+    inside an element to make it easier for people to read and understand.
+-->
+
+    <head>
+    <!--Code *about* the website, NOT displayed in the browser window.-->
+
+        <meta charset="UTF-8"> <!--Sets site to use standard characters.-->
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Sizes your site to the visitor's screen size -->
+
+        <meta name="author" content="Yazai">
+        <!--
+            Some tags like "meta" are self-closing. They have "attributes" 
+            but no inner content and they don't need or use a closing tag.
+        -->
+
+        <title>Yazai-BlackBoxInvestigation</title>
+        <!--The 'title' is what's displayed in the browser tab.-->
+
+        <link rel="stylesheet" href="style.css">
+        <!--`            HTML (HyperText Markup Language) code is for the website 
+            content. CSS (Cascading Style Sheets) code is for the website 
+            style. The line above tells the browser the file location and 
+            file name to find this code that you'll write/edit there.
+        -->
+
+        <link rel="icon" type="image/png" href="favicon.png">
+        <!--
+            When you make a favicon, export/name it exactly favicon.png
+            and upload to the top level of your repo, then this line of
+            code will use it as your site icon in the browser tab.
+        -->
+
+    </head>
+
+    <body> <!--Everything to be displayed in the browser window.-->
+
+        <!-- all of the code you have written so far gets pasted in here -->
+
+
+
+<h1>The Mystery Black Box Investigation</h1>
+<H2>CLAIM</h2>
+<p>There is 2 tubes going from the top inside the mystery black box that cuts the amount of water in half and lowers the amount of water coming out at one time.</p>
+<h2> EVIDENCE</h2>
+<p>We are in 414 on the 4th Floor of Engineering and Science University Magnet School. The blackbox is a box with unknown parts inside that takes water in and releases a certain amount out, The parts inside are a mystery which gives it the name the Mystery Black Box.</p>
+
+<p>This is second paragraph of evidence</p>
+<h2>REASONING</h2>
+<p>This is reasoning</p>
+<img src="media/IMG_0501.JPG" alt="Close up shot on Terminal" width="400">
+
+    </body>
+</html>
+<!-- Loads the 3D viewer from the web -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+
+<!-- Your scene: drag to spin, scroll to zoom -->
+<model-viewer id="scene" src="media/model.glb"
+    alt="My 3D scene of the black box"
+    camera-controls autoplay shadow-intensity="0.6">
+</model-viewer>
+
+<!-- Pauses the animation, or plays it again -->
+<button onclick="const m = document.getElementById('scene'); m.paused ? m.play() : m.pause();">
+    Play / Pause
+</button>
